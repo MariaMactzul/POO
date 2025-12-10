@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Registro de la Granja</h1>
+        <form>
+            <div class="mb-3">
+                <label for="exampleInputEmail1" class="form-label">Nombre</label>
+                <input type="text" class="form-control" id="Nombre" aria-describedby="emailHelp">
+            </div>
+            <div class="mb-3">
+                <label for="exampleInputEmail1" class="form-label">Especie</label>
+                <input type="text" class="form-control" id="Especie" aria-describedby="emailHelp">
+            </div>
+            <div class="mb-3">
+                <label for="exampleInputEmail1" class="form-label">Tipo de Alimentacion</label>
+                <input type="text" class="form-control" id="Alimentacion" aria-describedby="emailHelp">
+            </div>
+            <div class="mb-3">
+                <select id="Genero" class="form-select" aria-label="Default select example">
+                    <option selected disabled>Genero</option>
+                    <option value="Macho">Macho</option>
+                    <option value="Hembra">Hembra</option>
+                </select>
+            </div>
+            <div class="mb-3">
+                <select id="TipoAnimal" class="form-select" aria-label="Default select example">
+                    <option selected disabled>Tipo de Animal</option>
+                    <option value="Pollo">Pollo</option>
+                    <option value="Vaca">Vaca</option>
+                </select>
+            </div>
+            <div class="mb-3 d-none" id="LitrosLeche">
+                <label for="exampleInputEmail1" class="form-label">Litros de Leche</label>
+                <input type="text" class="form-control" id="Leche" aria-describedby="emailHelp">
+            </div>
+            <button id="EliminarAnimal" type="submit" class="btn btn-danger">Eliminar Animal</button>
+            <button id="AgregarAnimal" type="submit" class="btn btn-info">Agregar Animal</button>
+            <button id="verAnimales" type="submit" class="btn btn-primary">Ver Animales</button>
+        </form>
+
+        <table class="table mt-3">
+            <thead>
+                <tr>
+                    <th scope="col">Nombre</th>
+                    <th scope="col">Especie</th>
+                    <th scope="col">Genero</th>
+                    <th scope="col">Tipo de Alimentacion</th>
+                </tr>
+            </thead>
+            <tbody class="container2">
+
+            </tbody>
+        </table>
+
+    </div>
+    <script src="./module.mjs" type="module"></script>
+    <script src="./assets/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

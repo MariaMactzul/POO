@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transportes</title>
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1 class="m-3 text-center">Formulario de Transportes</h1>
+        <select id="TipoVehiculo" class="form-select mb-3" aria-label="Default select example">
+            <option value="" selected disabled>Elija un vehiculo</option>
+            <option value="Autobus">Autobus</option>
+            <option value="Tren">Tren</option>
+            <option value="Bicicleta">Bicicleta</option>
+        </select>
+        <div class="mb-3">
+            <label for="formGroupExampleInput" class="form-label">Marca</label>
+            <input type="text" class="form-control" id="marca" placeholder="Escriba la marca de su vehiculo...">
+        </div>
+        <div class="mb-3">
+            <label for="formGroupExampleInput2" class="form-label">Modelo</label>
+            <input type="text" class="form-control" id="modelo" placeholder="Escriba el modelo del vehiculo...">
+        </div>
+        <div class="mb-3">
+            <label for="formGroupExampleInput2" class="form-label">Capacidad</label>
+            <input type="number" class="form-control" id="capacidad" placeholder="Escriba la Capacidad del vehiculo...">
+        </div>
+
+        <div id="DatoExtra" class="mb-3 d-none">
+            <label for="formGroupExampleInput" class="form-label" id="Extra"></label>
+            <input type="text" class="form-control" id="Extra2" placeholder="Ingrese los datos...">
+        </div>
+
+        <select id="SelectBicicleta" class="form-select my-4 d-none" aria-label="Default select example">
+            <option value="" disabled selected>Tipo de Bicicleta</option>
+            <option value="Urbana">Urbana</option>
+            <option value="Montania">Montania</option>
+            <option value="Electrica">Electrica</option>
+        </select>
+
+        <!-- <div class="d-flex gap-4 my-3">
+            <button id="btnArrancar" class="btn btn-primary w-50">Arrancar</button>
+            <button id="btnParar" class="btn btn-primary w-50">Parar</button>
+        </div> -->
+
+        <div class="row gap-2 justify-content-center">
+            <button id="btnAgregar" class="btn btn-success col-lg-5">Agregar Datos</button>
+            <button id="btnCrear" class="btn btn-primary col-lg-5">Crear</button>
+        </div>
+
+        <h2 class="text-center my-5 fw-bold text-muted">Vehiculos Agragados</h2>
+        <table class="table mt-3">
+            <thead>
+                <tr>
+                    <th scope="col">Tpo de Vehiculo</th>
+                    <th scope="col">Modelo</th>
+                    <th scope="col">Marca</th>
+                    <th scope="col">Capacidad</th>
+                    <th scope="col">Dato Extra</th>
+                    <th scope="col">Estado</th>
+                    <th scope="col">Ver Descripcion</th>
+                </tr>
+            </thead>
+            <tbody class="cont">
+
+            </tbody>
+        </table>
+        <div id="estado">
+            
+        </div>
+
+        
+        <div id="Descripcion">
+     
+        </div>
+
+    </div>
+    <script src="./module.mjs" type="module"></script>
+    <script src="./assets/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
